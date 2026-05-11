@@ -1,0 +1,6 @@
+torch>=2.0
+torchvision>=0.15
+numpy>=1.21
+tqdm>=4.62
+tensorboard>=2.10
+Pillow>=9.0
